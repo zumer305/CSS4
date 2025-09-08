@@ -20,7 +20,7 @@ div:hover{
     margin-top:400px;
 }
 #opacity{
-    /* opacity means sab gayab */
+    /* opacity means sab gayab div(background+uper text) */
     background-color: green;
     opacity:0.5;
 

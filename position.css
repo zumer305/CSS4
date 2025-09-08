@@ -1,0 +1,41 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    display: inline-block;
+    margin: 20px;
+    border:2px solid black;
+    text-align: center;
+}
+/* no move */
+#static{
+    position: static;
+    background-color: yellow;
+    top:100px;
+    left:100px;
+}
+/* move from wheree it is placed (space create)*/
+#relative{
+    position: relative;
+    background-color: yellow;
+    top:100px;
+    left:100px;
+}
+
+/* move from top of page(no space) */
+#absolute{
+    position: absolute;
+    background-color: yellow;
+    top:100px;
+    left:100px;
+}
+
+/* move from  top of page(no space) */
+#fixed{
+    position: fixed;
+    background-color: yellow;
+    top:100px;
+    left:100px;
+}
+
+
